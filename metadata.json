@@ -1,0 +1,6 @@
+{
+  "name": "Piyush Bhatera — Productivity & Deadline Hub",
+  "description": "Personal progress tracker, daily task schedule, deadline tracker, productivity analytics, and achievement vault for Piyush Bhatera.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
